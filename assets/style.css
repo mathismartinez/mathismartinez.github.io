@@ -82,6 +82,9 @@ footer a{color:#fff}
 .case .lead{max-width:44rem}
 .facts{grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1.25rem 2.5rem;margin-top:2.5rem;padding-top:1.25rem;border-top:2px solid var(--green)}
 .facts dd{font-weight:500}
+.school{grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));margin-top:1rem;padding-top:0;border-top:0}
+.school dt{color:inherit;font-weight:700}
+.school dd{font-weight:400}
 .shot{display:block;width:100%;height:auto;margin-top:3rem;border:1px solid var(--line);border-radius:6px}
 .case section{margin-top:3.5rem;scroll-margin-top:1.5rem}
 .case section>p,.case section>ul{max-width:44rem;margin-top:.9rem}

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projets Epitech | Mathis Martinez</title>
+<meta name="description" content="Projets Epitech de Mathis Martinez : AssetBroker en C++, Kubernetes, Docker, Flutter et réseau.">
+<link rel="canonical" href="https://mathismartinez.github.io/projets/epitech.html">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top wrap">
+  <a class="name" href="../index.html">Mathis Martinez</a>
+  <nav aria-label="Navigation principale">
+    <a href="../index.html#agents">IA agentique</a>
+    <a href="../index.html#experience">Expérience</a>
+    <a href="../index.html#projets">Projets</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<main id="contenu" class="wrap case">
+  <h1>Projets Epitech</h1>
+  <p class="lead">Cinq projets d'école choisis pour ce qu'ils montrent : sécurité, Kubernetes, C++ et réseau. Je décris ici ma part. Seul le code d'AssetBroker est public.</p>
+  <section>
+    <h2>AssetBroker, plateforme pour équipes de sécurité</h2>
+    <p>Une plateforme qui recense des machines, les suit avec des agents et leur envoie des tâches. Projet d'équipe, d'octobre 2025 à mars 2026.</p>
+    <p class="mine">Ma part</p>
+    <ul><li>Gestionnaire de plugins : planification des outils à intervalle régulier, paramètres en JSON, tests de bout en bout.</li><li>Interfaces communes que chaque plugin (outil ou protocole) doit respecter.</li><li>Plugins de protocole TCP et UDP, reliés au reste du système par des sockets Unix.</li></ul>
+    <p class="stack">C++17, CMake, sockets, JSON</p>
+    <p class="links"><a href="https://github.com/AssetBroker">Code source</a></p>
+  </section>
+  <section>
+    <h2>Bernstein, une application sur Kubernetes</h2>
+    <p>Déployer une application de vote complète, du front à la base de données. Projet à deux, en octobre 2024, où j'ai écrit 23 des 30 commits.</p>
+    <p class="mine">Ma part</p>
+    <ul><li>Déploiements répliqués avec limites de ressources, règles de placement et redémarrage automatique.</li><li>Traefik en entrée, avec ses droits RBAC et les règles de routage.</li><li>PostgreSQL avec volume persistant, Redis, configuration et secrets séparés du code.</li><li>cAdvisor sur chaque nœud pour suivre les conteneurs.</li></ul>
+    <p class="stack">Kubernetes, Traefik, PostgreSQL, Redis, cAdvisor</p>
+  </section>
+  <section>
+    <h2>Whanos, construire et lancer cinq langages</h2>
+    <p>Une infrastructure qui met en conteneur une application selon son langage. Projet mené seul, en novembre 2024.</p>
+    <ul><li>Deux images Docker par langage, une de base et une autonome : C, Java, JavaScript, Python et Befunge.</li><li>Jenkins installé sur un cluster Minikube avec Helm.</li></ul>
+    <p class="stack">Docker, Jenkins, Helm, Minikube</p>
+  </section>
+  <section>
+    <h2>AREA, relier des services web</h2>
+    <p>Une application où une action sur un service en déclenche une autre ailleurs. Projet d'équipe.</p>
+    <p class="mine">Ma part</p>
+    <ul><li>Application mobile : création des automatisations, activation, profil et adresse du serveur configurable.</li><li>Construction de l'APK et lancement du web avec Docker.</li></ul>
+    <p class="stack">Flutter, Docker, API REST</p>
+  </section>
+  <section>
+    <h2>R-Type et la programmation réseau</h2>
+    <p>Un jeu multijoueur en C++ avec un moteur à composants (ECS) et un protocole réseau maison. Projet d'équipe.</p>
+    <p class="mine">Ma part</p>
+    <ul><li>Un Snake en ligne sur ce moteur : déplacements, score et pommes synchronisés entre serveur et clients.</li></ul>
+    <p>Avant cela, j'ai écrit en C un serveur FTP, travaillé sur une messagerie d'équipe client-serveur et sur le serveur du jeu en réseau Zappy, et recodé des fonctions de la bibliothèque C en assembleur.</p>
+    <p class="stack">C++, C, ECS, sockets, assembleur</p>
+  </section>
+
+  <p class="back"><a href="../index.html#projets">Tous les projets</a></p>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <h2>On en parle&nbsp;?</h2>
+    <p><a class="mail" href="mailto:mathis.martinez@epitech.eu">mathis.martinez@epitech.eu</a></p>
+    <p class="links"><a href="https://www.linkedin.com/in/mathis-martinez-702aa7265/">LinkedIn</a> <a href="https://github.com/mathismartinez">GitHub</a></p>
+  </div>
+</footer>
+</body>
+</html>
