@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cecurity, par Mathis Martinez</title>
+<meta name="description" content="Stage chez Cecurity : triage de vulnérabilités par IA, DAST automatisé et renouvellement de certificats.">
+<link rel="canonical" href="https://mathismartinez.github.io/projets/cecurity.html">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top wrap">
+  <a class="name" href="../index.html">Mathis Martinez</a>
+  <nav aria-label="Navigation principale">
+    <a href="../index.html#agents">IA agentique</a>
+    <a href="../index.html#experience">Expérience</a>
+    <a href="../index.html#projets">Projets</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<main id="contenu" class="wrap case">
+  <h1>Cecurity</h1>
+  <p class="lead">Dix mois de sécurité applicative chez un éditeur de solutions d'archivage électronique à valeur probante.</p>
+  <dl class="facts"><div><dt>Rôle</dt><dd>Stagiaire en sécurité applicative et DevSecOps</dd></div><div><dt>Période</dt><dd>Septembre 2025 – juin 2026</dd></div><div><dt>Outils</dt><dd>SonarQube, Dependency-Track, OWASP ZAP, Jenkins, OpenBao</dd></div></dl>
+  <section>
+    <h2>Trier les vulnérabilités avec l'IA</h2>
+    <p>Les outils d'analyse remontent beaucoup d'alertes, et toutes ne méritent pas la même attention. J'ai travaillé sur un triage assisté par IA des résultats de SonarQube et de Dependency-Track, intégré au pipeline CI/CD.</p>
+  </section>
+  <section>
+    <h2>Automatiser les scans dynamiques</h2>
+    <ul><li>Des pipelines Jenkins lancent OWASP ZAP sur les applications internes.</li><li>Le type de test (boîte noire, grise ou blanche) et la profondeur se choisissent au lancement.</li><li>Les résultats ont donné lieu à un rapport de pentest.</li></ul>
+  </section>
+  <section>
+    <h2>Renouveler les certificats sans intervention</h2>
+    <p>La durée de vie des certificats TLS diminue par étapes, jusqu'à 47 jours en 2029. Les renouveler à la main ne sera plus tenable.</p>
+    <ul><li>Étude de faisabilité, puis développement des fonctionnalités avec OpenBao, un fork de HashiCorp Vault.</li><li>Le même outil protège les secrets du coffre-fort numérique de l'entreprise.</li><li>Point d'avancement chaque semaine avec les équipes, en méthode agile.</li><li>Le stage s'est terminé avant la mise en production : je n'ai donc pas de résultat mesuré à présenter.</li></ul>
+  </section>
+  <section>
+    <h2>Pentests et performance</h2>
+    <p>J'ai aussi mené des pentests et des tests de performance sur trois produits de l'éditeur.</p>
+  </section>
+
+  <p class="back"><a href="../index.html#projets">Tous les projets</a></p>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <h2>On en parle&nbsp;?</h2>
+    <p><a class="mail" href="mailto:mathis.martinez@epitech.eu">mathis.martinez@epitech.eu</a></p>
+    <p class="links"><a href="https://www.linkedin.com/in/mathis-martinez-702aa7265/">LinkedIn</a> <a href="https://github.com/mathismartinez">GitHub</a></p>
+  </div>
+</footer>
+</body>
+</html>

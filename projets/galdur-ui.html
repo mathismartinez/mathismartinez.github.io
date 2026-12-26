@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galdur UI, par Mathis Martinez</title>
+<meta name="description" content="Galdur UI : bibliothèque d'interface libre pour mods Minecraft, performance et API publique.">
+<link rel="canonical" href="https://mathismartinez.github.io/projets/galdur-ui.html">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top wrap">
+  <a class="name" href="../index.html">Mathis Martinez</a>
+  <nav aria-label="Navigation principale">
+    <a href="../index.html#agents">IA agentique</a>
+    <a href="../index.html#experience">Expérience</a>
+    <a href="../index.html#projets">Projets</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<main id="contenu" class="wrap case">
+  <h1>Galdur UI</h1>
+  <p class="lead">Une bibliothèque libre pour créer les menus des mods Minecraft sans tout redessiner.</p>
+  <dl class="facts"><div><dt>Rôle</dt><dd>Cofondateur de Galdur Studio, développeur</dd></div><div><dt>Version</dt><dd>1.0 en octobre 2026</dd></div><div><dt>Technique</dt><dd>Java 21, NeoForge, Fabric, Forge</dd></div><div><dt>Licence</dt><dd>LGPL v3</dd></div></dl>
+  <img class="shot" src="../assets/img/galdur-ui.webp" width="1200" height="630" alt="Visuel de Galdur UI, bibliothèque d'interface pour mods Minecraft">
+  <section>
+    <h2>Le problème</h2>
+    <p>Chaque mod refait ses menus à la main, pixel par pixel. Galdur UI fournit les composants, le thème et la mise en page. Un développeur assemble son écran au lieu de le dessiner.</p>
+  </section>
+  <section>
+    <h2>Ce que j'ai développé</h2>
+    <ul><li>Panneaux, boutons, listes et grilles défilantes, onglets, barres de progression et animations.</li><li>Un thème en un seul fichier, rechargeable sans relancer le jeu et modifiable par un pack de ressources.</li><li>L'intégration avec JEI et EMI, deux mods très utilisés pour consulter les recettes.</li><li>La narration de chaque composant, pour les joueurs qui utilisent un lecteur d'écran.</li></ul>
+  </section>
+  <section>
+    <h2>Performance</h2>
+    <p>Sur la grille de tous les objets du jeu, l'affichage tourne à environ 120 images par seconde, contre 94 pour l'inventaire créatif de Minecraft sur la même machine. La mesure est faite avec Spark. Le gain vient du regroupement : le fond d'une grille se dessine en un seul appel.</p>
+  </section>
+  <section>
+    <h2>Qualité</h2>
+    <ul><li>Une API publique séparée du code interne, pour faire évoluer l'un sans casser l'autre.</li><li>La CI compile, teste et vérifie que les textures générées sont à jour.</li><li>Une documentation en français et en anglais.</li></ul>
+  </section>
+  <p class="links"><a href="https://github.com/Galdur-Studio/galdur-ui">Code source</a> <a href="https://modrinth.com/mod/galdur-ui">Modrinth</a> <a href="https://galdurstudio.com">Site du studio</a></p>
+
+  <p class="back"><a href="../index.html#projets">Tous les projets</a></p>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <h2>On en parle&nbsp;?</h2>
+    <p><a class="mail" href="mailto:mathis.martinez@epitech.eu">mathis.martinez@epitech.eu</a></p>
+    <p class="links"><a href="https://www.linkedin.com/in/mathis-martinez-702aa7265/">LinkedIn</a> <a href="https://github.com/mathismartinez">GitHub</a></p>
+  </div>
+</footer>
+</body>
+</html>

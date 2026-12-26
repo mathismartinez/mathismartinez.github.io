@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucarne, par Mathis Martinez</title>
+<meta name="description" content="Lucarne : application Android de télécommande, appairage sécurisé et CI/CD.">
+<link rel="canonical" href="https://mathismartinez.github.io/projets/lucarne.html">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top wrap">
+  <a class="name" href="../index.html">Mathis Martinez</a>
+  <nav aria-label="Navigation principale">
+    <a href="../index.html#agents">IA agentique</a>
+    <a href="../index.html#experience">Expérience</a>
+    <a href="../index.html#projets">Projets</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<main id="contenu" class="wrap case">
+  <h1>Lucarne</h1>
+  <p class="lead">Un media center de salon qui se commande depuis un téléphone Android.</p>
+  <dl class="facts"><div><dt>Rôle</dt><dd>Application mobile, CI/CD et médiathèque de démo</dd></div><div><dt>Période</dt><dd>Octobre 2026 – janvier 2027</dd></div><div><dt>Technique</dt><dd>React Native, Expo, TypeScript, GitHub Actions</dd></div><div><dt>Équipe</dt><dd>Trois étudiants, projet Epitech EpiKodi</dd></div></dl>
+  <img class="shot" src="../assets/img/lucarne.webp" width="1400" height="788" alt="Écran de Lucarne : un code à six chiffres et un QR code pour connecter un téléphone">
+  <section>
+    <h2>L'application Android</h2>
+    <ul><li>Elle trouve seule le media center sur le réseau local.</li><li>Télécommande avec retour haptique, médiathèque, file de lecture en temps réel, pistes audio et sous-titres.</li><li>Envoi d'un lien ou d'un fichier audio du téléphone vers la télé.</li><li>L'accessibilité de chaque écran est vérifiée par des tests.</li></ul>
+  </section>
+  <section>
+    <h2>Un appairage sécurisé</h2>
+    <p>Sans protection, n'importe quel appareil du réseau pourrait piloter la télé. Le téléphone doit donc saisir un code à six chiffres ou scanner un QR code. J'ai renforcé cette étape contre les boucles, les hôtes usurpés et les adresses falsifiées.</p>
+  </section>
+  <section>
+    <h2>Tester sans attendre</h2>
+    <p>L'API du media center n'était pas prête. J'ai écrit un faux media center qui imite le contrat prévu, pour développer et tester l'application de bout en bout.</p>
+  </section>
+  <section>
+    <h2>CI/CD</h2>
+    <ul><li>Chaque pull request passe par le lint, les tests et les builds.</li><li>Chaque fusion produit un APK Android et des paquets Linux et Windows.</li><li>Un tag publie une version avec ses notes.</li><li>Une seule commande installe tout le projet, avec une médiathèque de démo libre de droits.</li></ul>
+  </section>
+  <section>
+    <h2>Des règles communes pour les assistants IA</h2>
+    <p>Un seul fichier AGENTS.md vaut pour toute l'équipe et pour tous les outils. Pas de commit sans accord, et l'usage de l'IA est déclaré dans le README. Chacun doit pouvoir expliquer le code qu'il livre.</p>
+  </section>
+
+  <p class="back"><a href="../index.html#projets">Tous les projets</a></p>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <h2>On en parle&nbsp;?</h2>
+    <p><a class="mail" href="mailto:mathis.martinez@epitech.eu">mathis.martinez@epitech.eu</a></p>
+    <p class="links"><a href="https://www.linkedin.com/in/mathis-martinez-702aa7265/">LinkedIn</a> <a href="https://github.com/mathismartinez">GitHub</a></p>
+  </div>
+</footer>
+</body>
+</html>

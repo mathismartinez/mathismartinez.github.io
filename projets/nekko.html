@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nekko, par Mathis Martinez</title>
+<meta name="description" content="Nekko : double authentification, sessions multi-appareils, images Docker allégées et tests.">
+<link rel="canonical" href="https://mathismartinez.github.io/projets/nekko.html">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top wrap">
+  <a class="name" href="../index.html">Mathis Martinez</a>
+  <nav aria-label="Navigation principale">
+    <a href="../index.html#agents">IA agentique</a>
+    <a href="../index.html#experience">Expérience</a>
+    <a href="../index.html#projets">Projets</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<main id="contenu" class="wrap case">
+  <h1>Nekko</h1>
+  <p class="lead">Une application web et mobile qui réunit les refuges et les personnes qui veulent adopter un chat ou un chien.</p>
+  <dl class="facts"><div><dt>Rôle</dt><dd>Développeur, projet de fin d'études Epitech en équipe</dd></div><div><dt>Période</dt><dd>2025 – 2027</dd></div><div><dt>Technique</dt><dd>NestJS, NATS, MySQL, Redis, React, Expo, Docker</dd></div><div><dt>État</dt><dd>En ligne, App Store et Google Play</dd></div></dl>
+  <img class="shot" src="../assets/img/nekko.webp" width="1200" height="630" alt="Visuel de Nekko : « Adopter un chat ou un chien près de chez toi »">
+  <section>
+    <h2>Double authentification</h2>
+    <p>Le mot de passe seul ne suffit pas pour des comptes de refuge. J'ai ajouté une seconde étape par application d'authentification.</p>
+    <ul><li>Activation en deux temps : abandonner la configuration ne bloque jamais le compte.</li><li>Secrets chiffrés en AES-256-GCM et dix codes de récupération, affichés une seule fois et stockés hachés.</li><li>Entre les deux étapes, un jeton temporaire refusé partout ailleurs, y compris sur les websockets.</li><li>Un même code ne sert jamais deux fois, et le nombre d'essais est limité.</li><li>Désactiver la protection demande une preuve et ferme les autres sessions.</li></ul>
+  </section>
+  <section>
+    <h2>Sessions sur plusieurs appareils</h2>
+    <ul><li>Un modèle de session par appareil remplace le jeton unique stocké sur l'utilisateur.</li><li>Les jetons tournent à chaque renouvellement et peuvent être révoqués.</li><li>Sur mobile, ils sont gardés dans le stockage sécurisé du téléphone.</li></ul>
+  </section>
+  <section>
+    <h2>Des images Docker trois à quatre fois plus légères</h2>
+    <p>Les neuf services back avaient des images de 2,3 à 4,3 Go. Elles font maintenant 805 à 935 Mo.</p>
+    <ul><li>Un seul Dockerfile paramétré pour les neuf services, construit en plusieurs étapes.</li><li>Dépendances isolées par service : celles de l'application mobile se retrouvaient dans les images serveur.</li><li>Après un changement d'une ligne, la reconstruction prend 64 secondes.</li><li>J'ai écarté une optimisation courante de pnpm après mesure : elle ajoutait 2,26 Go par image.</li></ul>
+  </section>
+  <section>
+    <h2>Une architecture plus simple</h2>
+    <p>Le back était découpé en services trop dépendants les uns des autres. J'ai regroupé le swipe, la localisation et les questionnaires dans un seul service de découverte, en gardant le même contrat d'API pour le web et le mobile.</p>
+  </section>
+  <section>
+    <h2>Avis sur les refuges et tests</h2>
+    <ul><li>Seule une personne qui a vraiment adopté peut laisser un avis, avec note moyenne et modération.</li><li>Pipeline CI sur le web, le mobile et le back.</li><li>Couverture de tests portée au-dessus de 70 % sur les microservices.</li></ul>
+  </section>
+  <p class="links"><a href="https://nekko.fr">Site de Nekko</a> <a href="https://apps.apple.com/fr/app/nekko/id6824927804">App Store</a> <a href="https://play.google.com/store/apps/details?id=fr.nekko.mobile">Google Play</a></p>
+
+  <p class="back"><a href="../index.html#projets">Tous les projets</a></p>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <h2>On en parle&nbsp;?</h2>
+    <p><a class="mail" href="mailto:mathis.martinez@epitech.eu">mathis.martinez@epitech.eu</a></p>
+    <p class="links"><a href="https://www.linkedin.com/in/mathis-martinez-702aa7265/">LinkedIn</a> <a href="https://github.com/mathismartinez">GitHub</a></p>
+  </div>
+</footer>
+</body>
+</html>

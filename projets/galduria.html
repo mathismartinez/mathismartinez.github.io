@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galduria, par Mathis Martinez</title>
+<meta name="description" content="Galduria, jeu de rôle sur Minecraft : encadrement des équipes, moteur d'effets, économie et agents IA.">
+<link rel="canonical" href="https://mathismartinez.github.io/projets/galduria.html">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top wrap">
+  <a class="name" href="../index.html">Mathis Martinez</a>
+  <nav aria-label="Navigation principale">
+    <a href="../index.html#agents">IA agentique</a>
+    <a href="../index.html#experience">Expérience</a>
+    <a href="../index.html#projets">Projets</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<main id="contenu" class="wrap case">
+  <h1>Galduria</h1>
+  <p class="lead">Un jeu de rôle en ligne construit sur Minecraft : classes, créatures, métiers, économie et une carte faite pour lui.</p>
+  <dl class="facts"><div><dt>Rôle</dt><dd>Vice-président de l'association, responsable des équipes de développement</dd></div><div><dt>Depuis</dt><dd>Novembre 2026</dd></div><div><dt>Technique</dt><dd>Java, Fabric 1.21.1, Gradle, Python</dd></div><div><dt>État</dt><dd>En développement</dd></div></dl>
+  <section>
+    <h2>Encadrer les équipes</h2>
+    <p>Galduria est le projet principal de Galdur Studio, l'association dont je suis cofondateur et vice-président. J'encadre les équipes de développement et je code avec elles.</p>
+    <ul><li>Une branche par sujet, des commits au même format, une pull request par changement.</li><li>On fusionne quand la CI est verte. Un changement visible en jeu arrive avec une capture ou une vidéo.</li><li>Plus de 120 pull requests fusionnées depuis fin novembre 2026.</li></ul>
+  </section>
+  <section>
+    <h2>Ce que j'ai développé</h2>
+    <ul><li><strong>Moteur d'effets visuels.</strong> Les formes sont calculées à chaque image à partir de profils JSON et de l'état du joueur. Le serveur n'envoie que ce qui change.</li><li><strong>Économie.</strong> Objets à statistiques calculées, butin, métiers, usure, hôtel des ventes et commandes à un artisan.</li><li><strong>Simulateur d'équilibrage.</strong> Il joue la rotation de chaque classe pour calibrer les dégâts des six classes et les points de vie des créatures.</li><li><strong>Arbres de compétences.</strong> Structure en graphe, avec étages, rangs et prix selon les liens.</li><li><strong>Banc d'essai.</strong> Il fige le monde, filme sous plusieurs angles et mesure, pour comparer deux versions d'un même effet.</li></ul>
+  </section>
+  <section id="agents">
+    <h2>Des agents IA organisés comme une équipe</h2>
+    <p>Produire des classes, des créatures et une carte demande beaucoup de travail répétitif, avec un niveau à tenir. J'ai défini une quarantaine d'agents spécialisés sur Claude Code, répartis en cinq équipes : carte, classes, créatures, économie et interface.</p>
+    <ol class="crew">
+      <li><strong>Le producteur</strong><span>Découpe le travail, lance les agents et tranche. Il ne crée rien lui-même.</span></li>
+      <li><strong>Les spécialistes</strong><span>Un métier et un livrable chacun, avec seulement les documents utiles.</span></li>
+      <li><strong>Le testeur</strong><span>Lance les essais et rapporte des chiffres, sans juger.</span></li>
+      <li><strong>Le critique</strong><span>Juge sur captures, sans avoir participé au travail.</span></li>
+      <li><strong>L'humain</strong><span>Valide à la fin. Rien n'arrive sur la branche principale sans lui.</span></li>
+    </ol>
+  </section>
+  <section>
+    <h2>Skills, MCP et garde-fous</h2>
+    <ul><li><strong>Skills.</strong> Sept méthodes réutilisables. L'une impose de trouver la cause d'un défaut avant de changer un réglage, une autre encadre le travail sans surveillance.</li><li><strong>MCP.</strong> Les agents pilotent Blockbench pour modeler. Si la connexion ne répond pas, ils s'arrêtent et le disent.</li><li><strong>Contrôles.</strong> Une règle qu'un script peut vérifier sort du prompt. Chaque nouveau contrôle est essayé sur un cas fautif et sur un cas juste.</li><li><strong>Coût.</strong> Un modèle léger pour mesurer, un modèle plus puissant pour la plupart des critiques. Au-delà de six passages sur une même zone de la carte, on cherche la cause dans la méthode.</li><li><strong>Traces.</strong> Chaque décision est écrite dans un journal, avec sa raison.</li></ul>
+  </section>
+  <section>
+    <h2>Ce que j'en retiens</h2>
+    <p>Un agent ne doit pas valider son propre travail : celui qui produit et celui qui juge sont séparés. C'est la même idée que je veux appliquer au triage de vulnérabilités : l'agent propose, un contrôle vérifie, une personne décide.</p>
+  </section>
+
+  <p class="back"><a href="../index.html#projets">Tous les projets</a></p>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <h2>On en parle&nbsp;?</h2>
+    <p><a class="mail" href="mailto:mathis.martinez@epitech.eu">mathis.martinez@epitech.eu</a></p>
+    <p class="links"><a href="https://www.linkedin.com/in/mathis-martinez-702aa7265/">LinkedIn</a> <a href="https://github.com/mathismartinez">GitHub</a></p>
+  </div>
+</footer>
+</body>
+</html>
