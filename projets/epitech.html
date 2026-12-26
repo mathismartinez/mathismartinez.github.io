@@ -22,19 +22,17 @@
 </header>
 <main id="contenu" class="wrap case">
   <h1>Projets Epitech</h1>
-  <p class="lead">Cinq projets d'école choisis pour ce qu'ils montrent : sécurité, Kubernetes, C++ et réseau. Je décris ici ma part. Seul le code d'AssetBroker est public.</p>
+  <p class="lead">Les projets d'école qui comptent le plus pour la sécurité, l'infrastructure et le réseau. La plupart ont été menés en équipe : chaque fiche présente le projet entier.</p>
   <section>
     <h2>AssetBroker, plateforme pour équipes de sécurité</h2>
-    <p>Une plateforme qui recense des machines, les suit avec des agents et leur envoie des tâches. Projet d'équipe, d'octobre 2025 à mars 2026.</p>
-    <p class="mine">Ma part</p>
-    <ul><li>Gestionnaire de plugins : planification des outils à intervalle régulier, paramètres en JSON, tests de bout en bout.</li><li>Interfaces communes que chaque plugin (outil ou protocole) doit respecter.</li><li>Plugins de protocole TCP et UDP, reliés au reste du système par des sockets Unix.</li></ul>
-    <p class="stack">C++17, CMake, sockets, JSON</p>
+    <p>Une plateforme pour les équipes de pentest et les centres de supervision (SOC). Projet d'équipe, d'octobre 2025 à mars 2026.</p>
+    <ul><li>Suivi d'agents à distance, avec leur état en temps réel.</li><li>Création et répartition de tâches, par agent ou par groupe de cibles.</li><li>Journal d'événements filtrable par gravité, statistiques et génération de rapports.</li><li>Comptes par rôle : administrateur, pentester et client.</li><li>Système de plugins : outils planifiés, protocoles TCP, UDP et socket Unix. C'est la partie sur laquelle j'ai travaillé.</li></ul>
+    <p class="stack">C++17, Drogon, Next.js, MySQL, Docker, nginx</p>
     <p class="links"><a href="https://github.com/AssetBroker">Code source</a></p>
   </section>
   <section>
     <h2>Bernstein, une application sur Kubernetes</h2>
-    <p>Déployer une application de vote complète, du front à la base de données. Projet à deux, en octobre 2024, où j'ai écrit 23 des 30 commits.</p>
-    <p class="mine">Ma part</p>
+    <p>Déployer une application de vote complète, du front à la base de données. Projet à deux, en octobre 2024.</p>
     <ul><li>Déploiements répliqués avec limites de ressources, règles de placement et redémarrage automatique.</li><li>Traefik en entrée, avec ses droits RBAC et les règles de routage.</li><li>PostgreSQL avec volume persistant, Redis, configuration et secrets séparés du code.</li><li>cAdvisor sur chaque nœud pour suivre les conteneurs.</li></ul>
     <p class="stack">Kubernetes, Traefik, PostgreSQL, Redis, cAdvisor</p>
   </section>
@@ -46,18 +44,35 @@
   </section>
   <section>
     <h2>AREA, relier des services web</h2>
-    <p>Une application où une action sur un service en déclenche une autre ailleurs. Projet d'équipe.</p>
-    <p class="mine">Ma part</p>
-    <ul><li>Application mobile : création des automatisations, activation, profil et adresse du serveur configurable.</li><li>Construction de l'APK et lancement du web avec Docker.</li></ul>
-    <p class="stack">Flutter, Docker, API REST</p>
+    <p>Une application où une action sur un service en déclenche une autre ailleurs. Projet d'équipe, à l'automne 2024.</p>
+    <ul><li>API avec comptes, services connectés, dont GitHub, et exécution des automatisations.</li><li>Site web et application mobile pour créer, activer et suivre ses automatisations.</li><li>Interface d'administration et API documentée avec Swagger.</li><li>Ensemble lancé avec Docker Compose, APK Android compris.</li></ul>
+    <p class="stack">NestJS, React, Flutter, Docker, Swagger</p>
   </section>
   <section>
-    <h2>R-Type et la programmation réseau</h2>
-    <p>Un jeu multijoueur en C++ avec un moteur à composants (ECS) et un protocole réseau maison. Projet d'équipe.</p>
-    <p class="mine">Ma part</p>
-    <ul><li>Un Snake en ligne sur ce moteur : déplacements, score et pommes synchronisés entre serveur et clients.</li></ul>
-    <p>Avant cela, j'ai écrit en C un serveur FTP, travaillé sur une messagerie d'équipe client-serveur et sur le serveur du jeu en réseau Zappy, et recodé des fonctions de la bibliothèque C en assembleur.</p>
-    <p class="stack">C++, C, ECS, sockets, assembleur</p>
+    <h2>R-Type, un jeu multijoueur en C++</h2>
+    <p>Un jeu de tir en ligne à quatre joueurs, avec vagues d'ennemis et boss. Projet d'équipe.</p>
+    <ul><li>Moteur à composants (ECS) écrit par l'équipe, commun au client et au serveur.</li><li>Bibliothèque réseau sur UDP, avec salon d'attente et protocole documenté.</li><li>Éditeur de niveaux, et un Snake en ligne construit sur le même moteur.</li><li>Compilation Windows et Linux avec CMake.</li></ul>
+    <p class="stack">C++, CMake, UDP, ECS, GitHub Actions</p>
+  </section>
+  <section>
+    <h2>Survivor, un outil de gestion en équipe</h2>
+    <p>Un outil interne pour suivre des clients et des employés. Projet d'équipe.</p>
+    <ul><li>Fiches clients et employés, avec l'historique des rendez-vous.</li><li>Événements affichés sur une carte.</li><li>Tests fonctionnels côté serveur.</li></ul>
+    <p class="stack">NestJS, TypeScript, API REST</p>
+  </section>
+  <section>
+    <h2>Système, réseau et algorithmique</h2>
+    <ul>
+      <li><strong>Zappy</strong> : jeu en réseau où des équipes s'affrontent, avec serveur en C, interface graphique et intelligence artificielle en C++.</li>
+      <li><strong>MyTeams</strong> : messagerie d'équipe client-serveur en C, avec équipes, canaux et fils de discussion.</li>
+      <li><strong>MyFTP</strong> : serveur FTP en C.</li>
+      <li><strong>Plazza</strong> : simulation de pizzeria en C++, avec processus, threads et communication entre processus.</li>
+      <li><strong>Arcade</strong> : borne de jeux en C++ qui change de bibliothèque graphique pendant la partie.</li>
+      <li><strong>Raytracer</strong> : rendu d'images par lancer de rayons en C++.</li>
+      <li><strong>MyPandoc</strong> : convertisseur de documents en Haskell.</li>
+      <li><strong>Corewar et 42sh</strong> : machine virtuelle et interpréteur de commandes en C.</li>
+      <li><strong>MiniLibC</strong> : fonctions de la bibliothèque C réécrites en assembleur.</li>
+    </ul>
   </section>
 
   <p class="back"><a href="../index.html#projets">Tous les projets</a></p>
